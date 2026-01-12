@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">PORTFOLIO</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Photography</a></li>
+            <li><a href="#webdev">Web Dev</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">Halo, saya</p>
+            <h1 id="typing-text"></h1> <!-- Text will be injected by JS -->
+            <span class="cursor">|</span>
+            <p class="subtitle">Creative Photographer & Web Developer</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <!-- Placeholder image - User should replace this -->
+                    <img src="FOTO/FOTO PRIBADI.jpeg" alt="Foto Profil">
+                </div>
+                <div class="about-text">
+                    <h2>Tentang Saya</h2>
+                    <p class="bio">
+                        Hai, Saya adalah seorang fotografer dan web developer dengan pengalaman dalam menciptakan konten visual serta mengembangkan website yang fungsional dan menarik. Berbekal kemampuan fotografi, videografi, dan pemahaman dasar pengembangan web, saya terbiasa menggabungkan kreativitas visual dengan kebutuhan digital masa kini. Saat ini saya merupakan mahasiswa aktif Universitas Pendidikan Indonesia Kampus Cibiru, Program Studi Multimedia, yang terus mengembangkan skill dan wawasan di bidang kreatif dan teknologi digital.
+                    </p>
+                    <p class="bio">
+                        Dunia fotografi mengajarkan saya cara melihat keindahan, sementara dunia coding mengajarkan saya cara membangun struktur. 
+                        Saya menggabungkan kedua disiplin ini untuk menciptakan karya yang tidak hanya indah dilihat tetapi juga nyaman digunakan.
+                    </p>
+                    
+                    <div class="education">
+                        MAHASISWA AKTIF:</p>
+                        <img src="FOTO/LOGO UPI.png" alt="Logo Universitas" class="uni-logo">
+                    </div>
+
+                    <a href="#contact" class="btn">Hubungi Saya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Photography Style) -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Karya Fotografi</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item item-1">
+                    <img src="FOTO/1.jpeg" alt="Gallery 1">
+                </div>
+                <div class="gallery-item item-2">
+                    <img src="FOTO/2.jpeg" alt="Gallery 2">
+                </div>
+                <div class="gallery-item item-3">
+                    <img src="FOTO/3.jpeg" alt="Gallery 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Development Section -->
+    <section id="webdev" class="web-dev">
+        <div class="container">
+            <h2>Karya Web Development</h2>
+            <div class="web-grid">
+                <!-- Project 1 -->
+                <div class="web-card">
+                    <div class="web-image">
+                        <img src="FOTO/Screenshot (2).png" alt="Web Project 1">
+                    </div>
+                    <div class="web-info">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>Sebuah platform manajemen toko online yang responsif dengan fitur KALKULATOR BMI yang bertujuan supaya mengetahui berat badan kita ideal atau tidak.</p>
+                        <span class="tech-tag">HEALTHY HUSTLE</span>
+                        <span class="tech-tag">https://healthyhustle.github.io/</span>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="web-card">
+                    <div class="web-image">
+                        <img src="FOTO/Screenshot (5).png" alt="Web Project 2">
+                    </div>
+                    <div class="web-info">
+                        <h3>Event Company Profile</h3>
+                        <p>Website profil event kampus dengan desain modern circus dan animasi interaktif untuk meningkatkan branding.</p>
+                        <span class="tech-tag">IAUGURASI X PGT 2025</span>
+                        <span class="tech-tag">https://healthyhustle.github.io/INAUGURASI-X-PEDIAGOTTALENT-2025/</span>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Skills & Expertise Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Keahlian & Tools</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3><span class="icon">📷</span> Fotografi</h3>
+                    <ul class="skill-list">
+                        <li>Portrait Photography</li>
+                        <li>Landscape & Nature</li>
+                        <li>Adobe Lightroom</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Composition & Lighting</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><span class="icon">💻</span> Web Development</h3>
+                    <ul class="skill-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React / Vue</li>
+                        <li>Responsive Design</li>
+                        <li>UI/UX Principles</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certificates Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2>Pencapaian & Sertifikasi</h2>
+            <div class="achievement-grid">
+                <!-- Certificate 1: Competition -->
+                <div class="achievement-card">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Juara harapa Lomba Fotografi tigkat SMA se kta bandung dan cimahi</h3>
+                    <p class="cert-desc">
+                        Meraih penghargaan pertama dalam kompetisi "Fotografi tingkat SMA se kota bandung dan cimahi". 
+                        Karya saya yang berjudul "Tradisi adat sunda" dinilai memiliki komposisi dan cerita visual yang kuat, 
+                        mengalahkan 500+ peserta lainnya dari seluruh siswa sma di kora bandung dan cimahi.
+                    </p>
+                    <span class="cert-date">November 2024</span>
+                </div>
+                
+                <!-- Certificate 2: Training -->
+                <div class="achievement-card">
+                    <div class="cert-icon">🎓</div>
+                    <h3>Pelatihan dasar photgraphy</h3>
+                    <p class="cert-desc">
+                        Telah menyelesaikan pelatihan intensif selama 1 minggu di "Cempor diaspora kota bandung". 
+                        Pelatihan ini mencakup teknik pencahayaan Indor maupun outdor, komposisi warna, komposisi angle tempat, komunikasi dengan customer,
+                        dan post-processing digital workflow yang profesional.
+                    </p>
+                    <span class="cert-date">Desember 2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing Message -->
+    <section class="closing">
+        <div class="container">
+            <div class="closing-content">
+                <p class="thank-you">Terima Kasih</p>
+                <p class="closing-text">
+                    Suatu kehormatan bagi saya kalian telah meluangkan waktu untuk melihat portofolio ini. 
+                    Setiap karya di sini adalah bagian dari perjalanan saya untuk terus belajar dan berkarya. 
+                    Semoga kita dapat berkolaborasi dan menciptakan sesuatu yang luar biasa di masa depan.
+                </p>
+                <p class="signature">Salam hangat,</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Mari Bekerja Sama</h2>
+            <p>Tertarik untuk membuat sesuatu yang hebat bersama?</p>
+            <a href="mailto:email@contoh.com" class="email-link">08987425591/faisalrizky360@gmail.com</a>
+            
+            <div class="social-links">
+                <a href="https://www.instagram.com/faisalrzkyy17/" target="_blank">Instagram</a>
+                <a href="https://wa.me/628987425591" target="_blank">WhatsApp</a>
+                <a href="https://www.linkedin.com/in/faisal-rizky" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Portofolio Saya. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
